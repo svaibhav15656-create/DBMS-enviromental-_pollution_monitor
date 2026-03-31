@@ -1,0 +1,68 @@
+POST http://localhost:8080/api/stations
+Content-Type: application/json
+
+{
+  "name": "Central Station",
+  "location": "Downtown",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "latitude": 13.0827,
+  "longitude": 80.2707
+}
+###
+
+POST http://localhost:8080/api/records/1
+Content-Type: application/json
+
+{
+  "pm25": 120,
+  "pm10": 180,
+  "co": 2.5,
+  "no2": 40,
+  "so2": 20
+}
+###
+POST http://localhost:8080/api/records/1
+Content-Type: application/json
+
+{
+  "pm25": 150,
+  "pm10": 180,
+  "co": 3.0,
+  "no2": 40,
+  "so2": 20
+}
+###
+POST http://localhost:8080/api/records/1
+Content-Type: application/json
+
+{
+  "pm25": 150,
+  "pm10": 180,
+  "co": 3.0,
+  "no2": 40,
+  "so2": 20
+}
+###
+POST http://localhost:8080/api/records/2
+Content-Type: application/json
+
+{
+  "pm25": 85,
+  "pm10": 120,
+  "co": 1.5,
+  "no2": 45,
+  "so2": 20
+}
+###
+POST http://localhost:8080/api/records/4
+Content-Type: application/json
+
+{
+  "pm25": 130,
+  "pm10": 180,
+  "co": 2.1,
+  "no2": 75,
+  "so2": 40
+}
+
